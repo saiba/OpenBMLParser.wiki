@@ -1,16 +1,14 @@
-About saibabml
-====
+## About saibabml
 
 The saibabml parser is a Java reference implementation of an XML parser for the [Behavior Markup Language(BML)](http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki). Since parsing BML and obtaining constraints between sync points in behaviors specified in BML is a non-trivial endeavor, it is useful to have such a standard implementation. saibabml is currently used as the BML parser in the [AsapRealizer](http://asap-project.ewi.utwente.nl/) BML realizer.
 
-Obtaining binaries
-===
+## Obtaining binaries
+
 The latest jar files for saibabml can be found at
 http://hmirepo.ewi.utwente.nl/external/java/saiba/
 The saibabml directory contains the library itself, saibabml-test contains a jar file with test utilities that can be employed in junit tests of ones own BML behaviors or extensions.
 
-Compiling and building
-===
+## Compiling and building
 
 saibabml is compiled and built using apache [ant](http://ant.apache.org/). Use
     
@@ -24,14 +22,13 @@ to generate the jar files for saibabml from source. The jar files are placed in 
 doc: generate the javadoc (in the docs directory)
 junitreport: run the testcases and generate a test report (in test/report)
 
-Javadoc
-===
+## Javadoc
 
 [SaibaBML Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/SaibaBML-trunk-daily-CIT/Javadoc_for_saibabml)
 [SaibaBMLTest Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/SaibaBML-trunk-daily-CIT/javadoc/Javadoc_for_saibabml-test)
 
-Parsing BML
-===
+## Parsing BML
+
     BMLParser parser = new BMLParser();
     BehaviourBlock bb = new BehaviourBlock();
     bb.readXML(...
@@ -40,11 +37,10 @@ Parsing BML
 The result of the parse is a list of constraints and behaviours that can be obtained using the parser.getBehaviours() and parser.getConstraints() function. The parser may resolve constraints over multiple BehaviourBlocks (not tested very thoroughly), but typically it is cleaned using parser.clean() with each new block to parse.
 
 
-Making use of BML extension mechanisms in saibabml
-===
+## Making use of BML extension mechanisms in saibabml
 
-Using custom BML attributes in core (or other) behaviors
----
+### Using custom BML attributes in core (or other) behaviors
+
 BML behaviours may contain custom attributes. 
 For example:
 
@@ -69,8 +65,8 @@ or
 to obtain the value of the custom amplitude attribute.
 
 
-Using custom behavior elements
----
+### Using custom behavior elements
+
 Custom behaviours are constructed by creating a class for them that extends Behaviour.
 The custom behaviour class should be registered as follows:
 
@@ -78,15 +74,15 @@ The custom behaviour class should be registered as follows:
 
 saiba.bml.AbstractBehaviourTest (in saibabml-test.jar) provides a test set for such custom behaviours. See for example saiba.bml.ext.FaceFacsBehaviourTest for an example of its usage.
 
-Using description extensions
----
+### Using description extensions
+
 Description extensions are to be implemented as classes that extend Behaviour. They are registered as follows:
 
     BMLInfo.addDescriptionExtension(CustomExtBehaviour.xmlTag(), CustomExt.class);
 
 
-Using custom composition elements and attributes within the BML element
----
+### Using custom composition elements and attributes within the BML element
+
 BML blocks may contain composition elements beyond those of core BML, and custom attributes may be used within a bml block (rather than within a behaviour). For example, AsapRealizer allows a preplan attribute to be used within bml, and provides the CHUNK-AFTER composition. Example:
 
     <bml xmlns="http://www.bml-initiative.org/bml/bml-1.0" id="bml1"
