@@ -1,16 +1,16 @@
-## About saibabml
+## About OpenBMLParser
 
-The saibabml parser is a Java reference implementation of an XML parser for the [Behavior Markup Language(BML)](http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki). Since parsing BML and obtaining constraints between sync points in behaviors specified in BML is a non-trivial endeavor, it is useful to have such a standard implementation. saibabml is currently used as the BML parser in the [AsapRealizer](http://asap-project.ewi.utwente.nl/) BML realizer.
+OpenBMLParser is a Java implementation of an XML parser for the [Behavior Markup Language(BML)](http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki). Since parsing BML and obtaining constraints between sync points in behaviors specified in BML is a non-trivial endeavor, it is useful to have such a standard implementation. OpenBMLParser is currently used as the BML parser in the [AsapRealizer](http://asap-project.ewi.utwente.nl/) BML realizer.
 
 ## Obtaining binaries
 
-The latest jar files for saibabml can be found at
-http://hmirepo.ewi.utwente.nl/external/java/saiba/
-The saibabml directory contains the library itself, saibabml-test contains a jar file with test utilities that can be employed in junit tests of ones own BML behaviors or extensions.
+The latest jar files for OpenBMLParser can be found at
+http://hmirepo.ewi.utwente.nl/external/java/openbmlparser/
+The openbmlparser directory contains the library itself, openbmlparser-test contains a jar file with test utilities that can be employed in junit tests of ones own BML behaviors or extensions.
 
 ## Compiling and building
 
-saibabml is compiled and built using apache [ant](http://ant.apache.org/). Use
+OpenBMLParser is compiled and built using apache [ant](http://ant.apache.org/). Use
     
     ant compile
 
@@ -18,14 +18,14 @@ to compile;
     
     ant dist
 
-to generate the jar files for saibabml from source. The jar files are placed in the dist directory. Other useful ant targets are 
+to generate the jar files for OpenBMLParser from source. The jar files are placed in the dist directory. Other useful ant targets are 
 doc: generate the javadoc (in the docs directory)
 junitreport: run the testcases and generate a test report (in test/report)
 
 ## Javadoc
 
-[SaibaBML Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/SaibaBML-trunk-daily-CIT/Javadoc_for_saibabml)
-[SaibaBMLTest Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/SaibaBML-trunk-daily-CIT/javadoc/Javadoc_for_saibabml-test)
+[OpenBMLParser Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/OpenBMLParser-trunk-daily-CIT/Javadoc_for_openbmlparser)
+[OpenBMLParser Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/OpenBMLParser-trunk-daily-CIT/javadoc/Javadoc_for_openbmlparser-test)
 
 ## Parsing BML
 
@@ -37,7 +37,7 @@ junitreport: run the testcases and generate a test report (in test/report)
 The result of the parse is a list of constraints and behaviours that can be obtained using the parser.getBehaviours() and parser.getConstraints() function. The parser may resolve constraints over multiple BehaviourBlocks (not tested very thoroughly), but typically it is cleaned using parser.clean() with each new block to parse.
 
 
-## Making use of BML extension mechanisms in saibabml
+## Making use of BML extension mechanisms in OpenBMLParser
 
 ### Using custom BML attributes in core (or other) behaviors
 
@@ -72,7 +72,7 @@ The custom behaviour class should be registered as follows:
 
     BMLInfo.addBehaviourType(CustomBehaviour.xmlTag(), CustomBehaviour.class);
 
-saiba.bml.AbstractBehaviourTest (in saibabml-test.jar) provides a test set for such custom behaviours. See for example saiba.bml.ext.FaceFacsBehaviourTest for an example of its usage.
+saiba.bml.AbstractBehaviourTest (in openbmlparser-test.jar) provides a test set for such custom behaviours. See for example saiba.bml.ext.FaceFacsBehaviourTest for an example of its usage.
 
 ### Using description extensions
 
