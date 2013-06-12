@@ -25,7 +25,8 @@ junitreport: run the testcases and generate a test report (in test/report)
 ## Javadoc
 
 [OpenBMLParser Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/OpenBMLParser-trunk-daily-CIT/Javadoc_for_openbmlparser)
-[OpenBMLParser Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/OpenBMLParser-trunk-daily-CIT/javadoc/Javadoc_for_openbmlparser-test)
+
+[OpenBMLParser test Javadoc](https://ci.clf.cit-ec.de/view/SOA/job/OpenBMLParser-trunk-daily-CIT/javadoc/Javadoc_for_openbmlparser-test)
 
 ## Parsing BML
 
