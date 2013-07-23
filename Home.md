@@ -114,3 +114,24 @@ This BMLBehaviorAttributeExtension is then provided to the BehaviourBlock:
 
     BMLBBMLBehaviorAttributes bbmlbExt = new BMLBBMLBehaviorAttributes();
     BehaviourBlock block = new BehaviourBlock(bbmlbExt);
+
+## Parsing BML feedback
+To parse the feedback String feedback:
+
+    BMLFeedback fb = BMLFeedbackParser.parseFeedback(feedback);
+    if (fb instanceof BMLBlockProgressFeedback)
+    {
+        BMLBlockProgressFeedback bpf = (BMLBlockProgressFeedback) fb;
+    }
+    else if(fb instanceof BMLSyncPointProgressFeedback)
+    {
+        BMLSyncPointProgressFeedback spf = (BMLSyncPointProgressFeedback) fb;
+    }
+    else if(fb instanceof BMLPredictionFeedback)
+    {
+         BMLPredictionFeedback pf = (BMLPredictionFeedback) fb;
+    }
+    else if(fb instanceof BMLWarningFeedback)
+    {
+         BMLWarningFeedback wf = (BMLWarningFeedback) fb;
+    }
