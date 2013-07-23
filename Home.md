@@ -116,6 +116,11 @@ This BMLBehaviorAttributeExtension is then provided to the BehaviourBlock:
     BehaviourBlock block = new BehaviourBlock(bbmlbExt);
 
 ## Parsing BML feedback
+A BML Realizer provides e.g. the behavior planner with various types of feedback. Progress feedback gives information on the execution state of ongoing behaviors or BML blocks. Prediction feedback provides the expected timing of behaviors and or BML blocks. Warning feedback indicates that some behavior(s) failed.
+See also http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki#Feedback
+
+OpenBMLParser provides a parser for the different types of feedback and provides a class for each of them, wrapping their feedback information.
+
 To parse the feedback String feedback:
 
     BMLFeedback fb = BMLFeedbackParser.parseFeedback(feedback);
