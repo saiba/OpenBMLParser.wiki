@@ -161,6 +161,7 @@ Some examples:
      <bml>
 
 Or
+
     BehaviourBlock bb = builder
                 .id("bml1")
                 .addSpeechBehaviour("speech1", "Hello world")
@@ -168,7 +169,7 @@ Or
                 .addAtConstraint("speech1","start","h1","end")
                 .build();
     Constructs the BML block
-<bml id="bml1" composition="MERGE" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
+    <bml id="bml1" composition="MERGE" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
 	<constraint xmlns="http://www.bml-initiative.org/bml/bml-1.0">
 	    <synchronize xmlns="http://www.bml-initiative.org/bml/bml-1.0">
 	      <sync ref="bml1:speech1:start" xmlns="http://www.bml-initiative.org/bml/bml-1.0"/>
