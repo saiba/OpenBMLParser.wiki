@@ -168,7 +168,9 @@ Or
                 .addHeadBehaviour("h1", "NOD")
                 .addAtConstraint("speech1","start","h1","end")
                 .build();
+
     Constructs the BML block
+
     <bml id="bml1" composition="MERGE" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
 	<constraint xmlns="http://www.bml-initiative.org/bml/bml-1.0">
 	    <synchronize xmlns="http://www.bml-initiative.org/bml/bml-1.0">
