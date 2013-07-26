@@ -153,7 +153,8 @@ Some examples:
      BehaviourBlock bb = builder.id("bml1")
                                 .addHeadBehaviour("h1", "NOD",0.7f)
                                 .build();
-
+     String bmlBlock = bb.toBMLString());
+     
      Constructs the BML block
 
      <bml id="bml1" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
