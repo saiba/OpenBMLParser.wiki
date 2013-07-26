@@ -160,7 +160,7 @@ Some examples:
        <head id="h1" lexeme="NOD" amount="0.7"/>
      <bml>
 
-
+Or
     BehaviourBlock bb = builder
                 .id("bml1")
                 .addSpeechBehaviour("speech1", "Hello world")
