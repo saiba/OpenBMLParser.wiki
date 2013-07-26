@@ -145,7 +145,7 @@ To parse the feedback String feedback:
 
 OpenBMLParser provides the BehaviourBlockBuilder that allows one to easily construct BML blocks from within Java. This allows:
 * Author-friendly BML block construction in which the BML author is guided by the specific types and attributes that are allowed for each behavior and constraint.
- * Easy construction of BML blocks that contain dynamic parameters that are filled out at runtime in the Java program
+* Easy construction of BML blocks that contain dynamic parameters that are filled out at runtime in the Java program
 
 Some examples:
 
