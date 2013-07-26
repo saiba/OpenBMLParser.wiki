@@ -140,3 +140,20 @@ To parse the feedback String feedback:
     {
          BMLWarningFeedback wf = (BMLWarningFeedback) fb;
     }
+
+## Programmatic, dynamic construction of BML blocks in Java
+
+OpenBMLParser provides the BehaviourBlockBuilder that allows one to easily construct BML blocks from within Java. This allows:
+* Author-friendly BML block construction in which the BML author is guided by the specific types and attributes that are allowed for each behavior and constraint.
+ * Easy construction of BML blocks that contain dynamic parameters that are filled out at runtime in the Java program
+
+Some examples:
+BehaviourBlockBuilder builder = new BehaviourBlockBuilder();
+BehaviourBlock bb = builder.id("bml1")
+                           .addHeadBehaviour("h1", "NOD",0.7f)
+                           .build();
+
+Constructs the BML block
+<bml id="bml1" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
+  <head id="h1" lexeme="NOD" amount="0.7"/>
+<bml>
