@@ -154,8 +154,28 @@ Some examples:
                                 .addHeadBehaviour("h1", "NOD",0.7f)
                                 .build();
 
-Constructs the BML block
+     Constructs the BML block
 
      <bml id="bml1" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
        <head id="h1" lexeme="NOD" amount="0.7"/>
      <bml>
+
+
+    BehaviourBlock bb = builder
+                .id("bml1")
+                .addSpeechBehaviour("speech1", "Hello world")
+                .addHeadBehaviour("h1", "NOD")
+                .addAtConstraint("speech1","start","h1","end")
+                .build();
+    Constructs the BML block
+<bml id="bml1" composition="MERGE" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
+	<constraint xmlns="http://www.bml-initiative.org/bml/bml-1.0">
+	    <synchronize xmlns="http://www.bml-initiative.org/bml/bml-1.0">
+	      <sync ref="bml1:speech1:start" xmlns="http://www.bml-initiative.org/bml/bml-1.0"/>
+	      <sync ref="bml1:h1:end" xmlns="http://www.bml-initiative.org/bml/bml-1.0"/>
+	    </synchronize>
+	</constraint>
+	<speech id="bml1:speech1" xmlns="http://www.bml-initiative.org/bml/bml-1.0"><text>Hello world</text>
+	</speech>
+	<head lexeme="NOD" repetition="1" amount="0.5" id="bml1:h1" xmlns="http://www.bml-initiative.org/bml/bml-1.0"/>
+      </bml>
