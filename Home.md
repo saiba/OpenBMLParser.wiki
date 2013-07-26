@@ -172,14 +172,14 @@ Or
     Constructs the BML block
 
     <bml id="bml1" composition="MERGE" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
-      <constraint xmlns="http://www.bml-initiative.org/bml/bml-1.0">
-        <synchronize xmlns="http://www.bml-initiative.org/bml/bml-1.0">
-          <sync ref="bml1:speech1:start" xmlns="http://www.bml-initiative.org/bml/bml-1.0"/>
-          <sync ref="bml1:h1:end" xmlns="http://www.bml-initiative.org/bml/bml-1.0"/>
+      <constraint>
+        <synchronize>
+          <sync ref="bml1:speech1:start"/>
+          <sync ref="bml1:h1:end"/>
         </synchronize>
       </constraint>
-      <speech id="bml1:speech1" xmlns="http://www.bml-initiative.org/bml/bml-1.0">
+      <speech id="bml1:speech1">
         <text>Hello world</text>
       </speech>
-      <head lexeme="NOD" repetition="1" amount="0.5" id="bml1:h1" xmlns="http://www.bml-initiative.org/bml/bml-1.0"/>
+      <head lexeme="NOD" repetition="1" amount="0.5" id="bml1:h1"/>
      </bml>
