@@ -5,8 +5,8 @@ OpenBMLParser is a Java implementation of an XML parser for the [Behavior Markup
 ## Obtaining binaries
 
 The latest jar files for OpenBMLParser can be found at
-http://hmirepo.ewi.utwente.nl/external/java/openbmlparser/
-The openbmlparser directory contains the library itself, openbmlparser-test contains a jar file with test utilities that can be employed in junit tests of ones own BML behaviors or extensions.
+http://itchy.techfak.uni-bielefeld.de/ivyrepos/hmirepo/external/java/saiba/
+The openbmlparser directory contains the library itself, openbmlparser-test contains a jar file with test utilities that can be employed in junit tests of ones own BML behaviors or extensions, openbmlparser-testresource contains a set of test BML scripts.
 
 ## Compiling and building
 
